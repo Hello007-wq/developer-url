@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Lora:ital,wght@0,400..700;1,400..700&family=IBM+Plex+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Ocean Teal - Professional & Clean */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    
+    /* Primary: Ocean Teal #0D9488 */
+    --primary: 175 84% 32%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 175 84% 60%;
+    
+    /* Secondary: Slate #F0FDFA */
+    --secondary: 175 57% 96%;
+    --secondary-foreground: 175 84% 32%;
+    
+    /* Muted: Gray */
+    --muted: 215 16% 94%;
+    --muted-foreground: 215 16% 47%;
+    
+    /* Accent: Rose #E11D48 (for Designer flair) */
+    --accent: 343 81% 50%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 175 84% 32%;
+
+    /* Radius & Spacing */
+    --radius: 0.5rem;
+    --spacing: 0.25rem;
+
+    /* Fonts */
+    --font-sans: 'DM Sans', sans-serif;
+    --font-serif: 'Lora', serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--primary) / 0.2);
+    --shadow-glow: 0 0 20px hsl(var(--primary-glow) / 0.5);
+  }
+
+  .dark {
+    /* Deep Navy Background */
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    
+    --card: 217 33% 17%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 217 33% 17%;
+    --popover-foreground: 210 40% 98%;
+    
+    /* Primary: Teal #14B8A6 (Lighter for dark mode) */
+    --primary: 175 80% 40%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 175 80% 50%;
+    
+    /* Secondary: Darker Teal/Slate */
+    --secondary: 217 33% 20%;
+    --secondary-foreground: 210 40% 98%;
+    
+    /* Muted */
+    --muted: 217 33% 25%;
+    --muted-foreground: 215 20% 65%;
+    
+    /* Accent: Rose #FB7185 (Lighter for dark mode) */
+    --accent: 343 90% 71%;
+    --accent-foreground: 222 47% 11%;
+    
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 217 33% 25%;
+    --input: 217 33% 25%;
+    --ring: 175 80% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Animations */
+.animate-in {
+  animation: animateIn 0.5s ease-out forwards;
+}
+
+@keyframes animateIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
